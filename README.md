@@ -1,5 +1,4 @@
 # movie-watching
-# 🎬 Movie Watching Project (Network Programming)
 
 โปรเจกต์ระบบแนะนำภาพยนตร์และโหวตคะแนนแบบ Real-time โดยใช้ Python Socket
 
